@@ -1,0 +1,6 @@
+{
+  "name": "AutoDart Vision",
+  "description": "Multi-camera computer-vision darts auto-scoring system with 4-point homography calibration, live motion and takeout detection, X01/Cricket/Around-the-Clock scoring, and interactive dartboard analytics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
